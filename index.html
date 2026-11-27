@@ -151,13 +151,21 @@ footer p{max-width:none;margin:0 0 6px}
 @media(max-width:960px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.aa,.about,.contact{grid-template-columns:minmax(0,1fr)}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.prob,.steps,.tools{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.svc{grid-template-columns:minmax(0,1fr)}.nums b{font-size:28px}body{font-size:16px}}
+.svc4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:22px}
+.svc4>div{border-top:2px solid var(--ink);padding-top:12px}
+.svc4>div.hot{border-top-color:var(--claret)}
+.svc4 p{color:var(--mute);font-size:16px;margin:0}
+.me{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:start}
+.me ul{margin:0;padding-left:1.1em;color:var(--mute);font-size:16px}
+.me li{margin-bottom:6px}
+@media(max-width:960px){.svc4{grid-template-columns:repeat(2,minmax(0,1fr))}.me{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.svc4{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
-
 <header class="nav"><div class="wrap">
 <a class="brand" href="#top">Andrea Milaneschi <span>· Controllo di gestione</span></a>
-<nav aria-label="Sezioni"><a href="#servizi">Servizi</a><a href="#strumenti">Strumenti</a><a href="#adeguati-assetti">Adeguati assetti</a><a href="#chi-sono">Chi sono</a><a href="#domande">Domande</a></nav>
+<nav aria-label="Sezioni"><a href="#servizi">Servizi</a><a href="#prova">Prova gratis</a><a href="#chi-sono">Chi sono</a></nav>
 <a class="btn" href="#contatti">Contatti</a>
 </div></header>
 
@@ -165,141 +173,60 @@ footer p{max-width:none;margin:0 0 6px}
 <section class="band"><div class="wrap hero">
 <div>
 <p class="kicker">Controllo di gestione per PMI manifatturiere</p>
-<h1>Sapere quanto guadagni su ogni cliente, ogni articolo, ogni commessa</h1>
-<p class="lead">Parto dai dati che hai già, bilancio e gestionale. In poche settimane hai i numeri per decidere prezzi, clienti e investimenti, senza comprare nuovi software.</p>
-<div class="btns"><a class="btn" href="https://andrea-milaneschi.github.io/calcolatore-costo-orario/">Calcola il tuo costo orario</a><a class="btn o" href="mailto:andreamilaneschi95@gmail.com?subject=Vorrei%20prenotare%2020%20minuti">Prenota 20 minuti gratuiti</a></div>
-<div class="trust"><span><b>Master in Controllo di Gestione</b> · 24ORE Business School</span><span><b>Dal 2020</b> nell'industria manifatturiera</span><span><b>Valdarno</b>, Arezzo, Firenze, Siena</span></div>
+<h1>Scopri dove la tua azienda guadagna e dove perde</h1>
+<p class="lead">Margini per cliente e commessa, costi e cassa. Parto dai dati che hai già.</p>
+<div class="btns"><a class="btn" href="https://andrea-milaneschi.github.io/calcolatore-costo-orario/">Prova il calcolatore gratuito</a><a class="btn o" href="#contatti">Contattami</a></div>
 </div>
-<a class="shot" href="https://andrea-milaneschi.github.io/cruscotto-marginalita-pmi/"><img src="img/cruscotto.png" alt="Anteprima del cruscotto di marginalità: il cliente più grande vale il 39% dei ricavi ma rende 80 euro l'ora" width="1200" height="630"><span>Cruscotto di esempio, con dati inventati · aprilo e prova il simulatore →</span></a>
+<a class="shot" href="https://andrea-milaneschi.github.io/cruscotto-marginalita-pmi/"><img src="img/cruscotto.png" alt="Anteprima del cruscotto di marginalità" width="1200" height="630"><span>Guarda un cruscotto di esempio →</span></a>
 </div></section>
 
-<section class="band alt"><div class="wrap">
-<h2>I numeri ci sono già. Manca chi li mette in fila.</h2>
-<div class="prob">
-<div><h3>Il bilancio arriva tardi</h3><p>Lo vedi a maggio, sull'anno prima. Nel frattempo hai già fissato i prezzi e accettato gli ordini.</p></div>
-<div><h3>Il cliente più grande non è sempre il migliore</h3><p>Porta fatturato, ma quante ore assorbe? Senza il costo pieno di un'ora non lo sai.</p></div>
-<div><h3>La cassa sorprende</h3><p>L'utile c'è, i soldi in banca no. Il motivo di solito sta negli incassi e nel magazzino.</p></div>
+<section class="band alt" id="servizi"><div class="wrap">
+<h2>Servizi</h2>
+<div class="svc4">
+<div><h3>Check-up di bilancio</h3><p>Come sta davvero l'azienda e le prime cose da sistemare.</p></div>
+<div><h3>Marginalità</h3><p>Quanto guadagni su ogni cliente, articolo e commessa.</p></div>
+<div class="hot"><h3>Adeguati assetti</h3><p>Budget, cassa e segnali di allarme richiesti dall'art. 2086 c.c.</p></div>
+<div><h3>Cruscotto mensile</h3><p>I tuoi numeri aggiornati ogni mese, letti insieme.</p></div>
 </div>
+<p class="sub" style="margin-top:22px">Primo incontro di 20 minuti gratuito. Poi un preventivo a corpo.</p>
 </div></section>
 
-<section class="band" id="servizi"><div class="wrap">
-<p class="kicker">Servizi</p>
-<h2>Quattro modi per lavorare insieme</h2>
-<p class="sub">Si parte sempre da 20 minuti gratuiti: mi racconti la situazione e ti dico se e dove posso esserti utile. Poi un preventivo a corpo, con tempi e consegne scritti.</p>
-<div class="svc">
-<div><span class="t">1–2 settimane</span><h3>Check-up di bilancio</h3><p class="q">Come sta davvero l'azienda?</p><ul><li>Bilancio riclassificato degli ultimi 3 anni</li><li>Redditività, solidità, liquidità</li><li>Dove va la cassa</li><li>Le 3–5 cose da sistemare per prime</li></ul></div>
-<div class="hot"><span class="t">4–6 settimane</span><h3>Adeguati assetti</h3><p class="q">Ho gli strumenti che chiede l'art. 2086?</p><ul><li>Budget a 12 mesi e piano di cassa</li><li>Cassa a 13 settimane</li><li>Segnali di allarme del Codice della crisi</li><li>Procedura scritta di due pagine</li></ul></div>
-<div><span class="t">3–4 settimane</span><h3>Marginalità</h3><p class="q">Dove guadagno e dove perdo?</p><ul><li>Costo pieno di un'ora di produzione</li><li>Margine per cliente, articolo, commessa</li><li>Punto di pareggio</li><li>Prezzi minimi e azioni in euro</li></ul></div>
-<div><span class="t">Ogni mese</span><h3>Cruscotto mensile</h3><p class="q">Come stiamo andando questo mese?</p><ul><li>Conto economico mensile e budget</li><li>Scostamenti spiegati, non solo elencati</li><li>Margini e cassa aggiornati</li><li>Un'ora al mese per decidere insieme</li></ul></div>
-</div>
-</div></section>
-
-<section class="band dark" id="check-up"><div class="wrap">
-<p class="kicker" style="color:#f08aa8">Check-up gratuito</p>
-<h2>Un primo parere sui tuoi numeri, senza impegno</h2>
-<div class="steps">
-<div><h3>Fai il calcolo</h3><p class="sub">Inserisci otto numeri del tuo bilancio nel calcolatore. Il conto si fa nel tuo browser: nessun dato viene inviato.</p></div>
-<div><h3>Mandami il riepilogo</h3><p class="sub">Un pulsante apre una mail già compilata. Aggiungi nome dell'azienda e settore.</p></div>
-<div><h3>Ricevi una pagina</h3><p class="sub">Entro 48 ore lavorative: dove sei rispetto al tuo costo pieno e cosa guardare per primo. Poi decidi tu.</p></div>
-</div>
-<div class="btns"><a class="btn" href="https://andrea-milaneschi.github.io/calcolatore-costo-orario/">Apri il calcolatore</a></div>
-</div></section>
-
-<section class="band" id="strumenti"><div class="wrap">
-<p class="kicker">Strumenti da provare</p>
-<h2>Guarda come lavoro, prima di parlarne</h2>
-<p class="sub">Due strumenti costruiti su un'azienda di esempio. Si aprono anche dal telefono, senza registrazione.</p>
+<section class="band" id="prova"><div class="wrap">
+<h2>Prova gratis</h2>
 <div class="tools">
-<a class="tool" href="https://andrea-milaneschi.github.io/calcolatore-costo-orario/"><img src="img/calcolatore.png" alt="Anteprima del calcolatore del costo orario" width="1200" height="630" loading="lazy"><div><h3>Quanto ti costa davvero un'ora di lavoro?</h3><p>Il costo pieno di un'ora di produzione e quanto ti rende, o ti fa perdere, il cliente principale.</p><span class="go">Apri il calcolatore →</span></div></a>
-<a class="tool" href="https://andrea-milaneschi.github.io/cruscotto-marginalita-pmi/"><img src="img/cruscotto.png" alt="Anteprima del cruscotto di marginalità" width="1200" height="630" loading="lazy"><div><h3>Cruscotto di marginalità</h3><p>Il caso di una pelletteria terzista: margini per cliente, perché l'EBITDA è calato e un simulatore per provare le soluzioni.</p><span class="go">Apri il cruscotto →</span></div></a>
-</div>
-<h3 style="margin-top:34px">Il caso di esempio in quattro numeri</h3>
-<div class="nums" style="margin-top:12px">
-<div><b>39%</b><span>dei ricavi dal cliente principale</span></div>
-<div><b>49%</b><span>delle ore di produzione assorbite da lui</span></div>
-<div><b>80 €</b><span>di ricavo per ora, contro 107–192 € degli altri clienti</span></div>
-<div><b>+160 mila €</b><span>di EBITDA con due interventi su prezzo e ore</span></div>
-</div>
-<p class="note">Azienda e numeri inventati, con proporzioni realistiche per il settore. Altre demo con dati simulati su <a href="https://github.com/andrea-milaneschi">github.com/andrea-milaneschi</a>.</p>
-</div></section>
-
-<section class="band alt" id="adeguati-assetti"><div class="wrap">
-<p class="kicker">Adeguati assetti</p>
-<h2>Lo strumento che la legge ti chiede, costruito perché serva davvero</h2>
-<div class="aa">
-<div>
-<p>Dal 2019 l'art. 2086 del Codice civile obbliga l'imprenditore che opera in forma societaria o collettiva a dotarsi di un assetto organizzativo, amministrativo e contabile adeguato alla natura e alle dimensioni dell'impresa. Il Codice della crisi (art. 3) precisa cosa deve permettere: vedere gli squilibri, verificare che i debiti siano sostenibili nei 12 mesi successivi e accorgersi in tempo dei segnali di allarme.</p>
-<p>Nella maggior parte delle PMI i dati per farlo ci sono già, tra bilancio, gestionale e banca. Manca chi li mette in fila e li tiene aggiornati.</p>
-<p class="callout">La responsabilità degli assetti resta all'amministratore. Io costruisco gli strumenti e il metodo e li lascio in azienda, lavorando insieme al tuo commercialista, non al suo posto.</p>
-<div class="btns"><a class="btn" href="mailto:andreamilaneschi95@gmail.com?subject=Adeguati%20assetti%3A%20vorrei%20parlarne">Parliamone in 20 minuti</a></div>
-</div>
-<ol>
-<li><b>Bilancio riclassificato e indici</b><span>Ultimi tre esercizi: redditività, solidità, liquidità, con il confronto anno su anno.</span></li>
-<li><b>Budget a 12 mesi e piano di cassa mensile</b><span>Ricavi, costi e flussi previsti, per verificare che i debiti siano sostenibili nei 12 mesi successivi.</span></li>
-<li><b>Previsione di cassa a 13 settimane</b><span>Incassi e pagamenti settimana per settimana, aggiornabile in un quarto d'ora.</span></li>
-<li><b>Controllo mensile dei segnali di allarme</b><span>Le soglie dell'art. 3, comma 4: stipendi, fornitori, banche ed enti pubblici scaduti oltre i limiti di legge.</span></li>
-<li><b>Costo pieno orario e margine per cliente</b><span>La contabilità analitica che dice dove l'azienda guadagna e dove perde.</span></li>
-<li><b>Procedura scritta di due pagine</b><span>Chi aggiorna cosa, quando, e chi lo legge: l'assetto esiste sulla carta e nei fatti.</span></li>
-</ol>
+<a class="tool" href="https://andrea-milaneschi.github.io/calcolatore-costo-orario/"><img src="img/calcolatore.png" alt="Anteprima del calcolatore del costo orario" width="1200" height="630" loading="lazy"><div><h3>Quanto ti costa un'ora di lavoro?</h3><p>Otto numeri del bilancio. Mandami il risultato e ricevi un commento gratuito in 48 ore.</p><span class="go">Apri il calcolatore →</span></div></a>
+<a class="tool" href="https://andrea-milaneschi.github.io/cruscotto-marginalita-pmi/"><img src="img/cruscotto.png" alt="Anteprima del cruscotto di marginalità" width="1200" height="630" loading="lazy"><div><h3>Cruscotto di esempio</h3><p>Un'azienda inventata: margini per cliente e un simulatore per provare le soluzioni.</p><span class="go">Apri il cruscotto →</span></div></a>
 </div>
 </div></section>
 
-<section class="band" id="chi-sono"><div class="wrap">
-<p class="kicker">Chi sono</p>
-<h2>Parlo la lingua del reparto e quella del bilancio</h2>
-<div class="about">
+<section class="band alt" id="chi-sono"><div class="wrap me">
 <div>
-<p>Lavoro nell'industria manifatturiera dal 2020, tra produzione, laboratorio, qualità e ricerca e sviluppo. Oggi sono Responsabile del Laboratorio Controllo Qualità e R&amp;S in Tecnomet, e in parallelo aiuto le PMI manifatturiere a capire dove guadagnano e dove perdono.</p>
+<h2>Chi sono</h2>
+<p>Lavoro nell'industria manifatturiera dal 2020. Oggi sono Responsabile del Laboratorio Controllo Qualità e R&amp;S in Tecnomet e, in parallelo, aiuto le piccole aziende a leggere i propri numeri.</p>
+</div>
 <ul>
 <li>Master in Controllo di Gestione, 24ORE Business School</li>
-<li>Laurea in Scienze Farmaceutiche Applicate, Università di Firenze</li>
-<li>Cruscotti in Python e SQL su archivi gestionali di oltre 180.000 righe</li>
-<li>Coautore di tre articoli scientifici peer-reviewed</li>
+<li>Lavoro insieme al tuo commercialista, non al suo posto</li>
+<li>Di persona in Valdarno, Arezzo, Firenze e Siena</li>
 </ul>
-</div>
-<div class="how">
-<div><b>Parto dal problema, non dallo strumento</b><span>Excel, SQL o un cruscotto web: scelgo quello che serve alla domanda. A volte la risposta giusta è un foglio di calcolo scritto bene.</span></div>
-<div><b>Verifico i numeri con chi li vive</b><span>Un margine che il responsabile di produzione non riconosce è un margine sbagliato.</span></div>
-<div><b>Gli strumenti restano a te</b><span>Report, fogli e cruscotti rimangono in azienda e li sai aggiornare anche senza di me.</span></div>
-</div>
-</div>
-</div></section>
-
-<section class="band alt" id="domande"><div class="wrap">
-<p class="kicker">Domande frequenti</p>
-<h2>Prima di scrivermi</h2>
-<div class="faq">
-<details><summary>Quanto costa?</summary><p>Dipende da quanto sono ordinati i dati e da quanti clienti e articoli ci sono. Dopo i 20 minuti gratuiti ricevi un preventivo a corpo, con durata e consegne scritte. Nessuna tariffa oraria aperta.</p></details>
-<details><summary>Cosa ti serve per iniziare?</summary><p>I bilanci degli ultimi tre anni e alcune estrazioni dal gestionale: fatturato per cliente e articolo e, se ci sono, le ore per commessa. Se le ore non vengono registrate si parte da una stima e la si migliora strada facendo.</p></details>
-<details><summary>Ho già il commercialista. Che differenza c'è?</summary><p>Il commercialista cura il bilancio, le imposte e gli adempimenti. Io lavoro sui numeri di gestione: per cliente, per commessa, mese per mese, per decidere prezzi e priorità. Lavoro insieme a lui, non al suo posto.</p></details>
-<details><summary>Sei un commercialista?</summary><p>No. Sono un consulente di controllo di gestione ed esercito una professione non organizzata in ordini o collegi, ai sensi della Legge 4/2013. Non firmo bilanci, dichiarazioni o attestazioni e non mi occupo di paghe né di rapporti con le banche per ottenere finanziamenti: questi restano al tuo commercialista e ai professionisti abilitati.</p></details>
-<details><summary>Che fine fanno i miei dati?</summary><p>Restano tuoi. Firmiamo un accordo di riservatezza prima che io riceva qualunque file, e a fine lavoro gli strumenti restano in azienda. I calcolatori di questo sito non inviano nulla: il conto si fa nel tuo browser.</p></details>
-<details><summary>Quanto tempo chiede a me e ai miei?</summary><p>Un incontro di avvio di un'ora, poi circa mezz'ora a settimana con chi gestisce amministrazione e gestionale. Le riunioni con te sono quelle in cui si decide.</p></details>
-<details><summary>Il caso del cruscotto è un cliente vero?</summary><p>No, è un'azienda di esempio costruita su numeri realistici, per mostrare il metodo senza esporre nessuno.</p></details>
-<details><summary>Dove lavori?</summary><p>In azienda, di persona, in Valdarno e nelle province di Arezzo, Firenze e Siena. A distanza nel resto d'Italia.</p></details>
-</div>
-<div class="zone" aria-label="Zone servite di persona"><span>Valdarno</span><span>Arezzo e provincia</span><span>Firenze e provincia</span><span>Siena e provincia</span><span>A distanza: tutta Italia</span></div>
 </div></section>
 
 <section class="band dark" id="contatti"><div class="wrap contact">
 <div>
-<p class="kicker" style="color:#f08aa8">Contatti</p>
 <h2>Parliamone in 20 minuti</h2>
-<p class="sub">Scrivimi due righe sulla tua azienda e su cosa vorresti capire dei tuoi numeri. Ti rispondo entro due giorni lavorativi con qualche data per sentirci.</p>
-<div class="btns"><a class="btn" href="mailto:andreamilaneschi95@gmail.com?subject=Vorrei%20prenotare%2020%20minuti">Scrivimi</a><a class="btn o" href="https://andrea-milaneschi.github.io/calcolatore-costo-orario/">Prima prova il calcolatore</a></div>
+<p class="sub">Scrivimi due righe sulla tua azienda. Ti rispondo entro due giorni lavorativi.</p>
+<div class="btns"><a class="btn" href="mailto:andreamilaneschi95@gmail.com?subject=Vorrei%20prenotare%2020%20minuti">Scrivimi</a></div>
 </div>
 <div class="clist">
 <a href="mailto:andreamilaneschi95@gmail.com">Email <em>andreamilaneschi95@gmail.com</em></a>
-<a href="https://it.linkedin.com/in/andrea-milaneschi-a5abab196">LinkedIn <em>andrea-milaneschi-a5abab196</em></a>
-<a href="https://github.com/andrea-milaneschi">GitHub <em>andrea-milaneschi</em></a>
-<a href="Andrea-Milaneschi-Controllo-di-gestione.pdf" download>Presentazione in PDF <em>2 pagine</em></a>
+<a href="https://it.linkedin.com/in/andrea-milaneschi-a5abab196">LinkedIn <em>Andrea Milaneschi</em></a>
+<a href="Andrea-Milaneschi-Controllo-di-gestione.pdf" download>Presentazione <em>PDF, 2 pagine</em></a>
 </div>
 </div></section>
 </main>
 
-<footer class="band" style="padding-block:28px"><div class="wrap">
-<p><b style="color:var(--ink)">Andrea Milaneschi</b> · Controllo di gestione e analisi dei dati per PMI manifatturiere · Terranuova Bracciolini (AR)</p>
-<p>Professione non organizzata in ordini o collegi ai sensi della Legge 14 gennaio 2013, n. 4. Non svolgo attività riservate agli iscritti in albi: revisione e attestazioni sui bilanci, adempimenti fiscali e del lavoro, mediazione creditizia.</p>
+<footer class="band" style="padding-block:24px"><div class="wrap">
+<p>Andrea Milaneschi · Terranuova Bracciolini (AR) · Professione non organizzata ai sensi della Legge 4/2013. Non svolgo attività riservate agli iscritti in albi.</p>
 </div></footer>
 </body>
 </html>
