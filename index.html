@@ -90,7 +90,7 @@ p{margin:0 0 14px;max-width:64ch}
 
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:22px 0 24px;counter-reset:s}
-.steps>div{border-top:1px solid color-mix(in srgb,var(--bg) 35%,transparent);padding-top:12px}
+.steps>div{border-top:2px solid var(--ink);padding-top:12px}
 .steps h3::before{counter-increment:s;content:counter(s) ". ";color:var(--claret)}
 .dark .steps h3::before{color:#f08aa8}
 .steps p{font-size:16px;margin:0}
@@ -154,6 +154,7 @@ footer p{max-width:none;margin:0 0 6px}
 .svc4>div{border-top:2px solid var(--ink);padding-top:12px}
 .svc4>div.hot{border-top-color:var(--claret)}
 .svc4 p{color:var(--mute);font-size:16px;margin:0}
+.svc4 .q{color:var(--claret);font-weight:600;font-size:15px;margin:0 0 6px}
 .me{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:start}
 .me ul{margin:0;padding-left:1.1em;color:var(--mute);font-size:16px}
 .me li{margin-bottom:6px}
@@ -164,7 +165,7 @@ footer p{max-width:none;margin:0 0 6px}
 <body>
 <header class="nav"><div class="wrap">
 <a class="brand" href="#top">Andrea Milaneschi <span>· Controllo di gestione</span></a>
-<nav aria-label="Sezioni"><a href="#servizi">Servizi</a><a href="#prova">Prova gratis</a><a href="#chi-sono">Chi sono</a></nav>
+<nav aria-label="Sezioni"><a href="#servizi">Servizi</a><a href="#come-funziona">Come funziona</a><a href="#prova">Prova gratis</a><a href="#chi-sono">Chi sono</a></nav>
 <a class="btn" href="#contatti">Contatti</a>
 </div></header>
 
@@ -173,7 +174,7 @@ footer p{max-width:none;margin:0 0 6px}
 <div>
 <p class="kicker">Controllo di gestione per PMI manifatturiere</p>
 <h1>Scopri dove la tua azienda guadagna e dove perde</h1>
-<p class="lead">Margini per cliente e commessa, costi e cassa. Parto dai dati che hai già.</p>
+<p class="lead">Ti mostro quali clienti, articoli e lavorazioni ti fanno guadagnare e quali ti fanno perdere soldi. Parto dai dati che hai già: bilancio, fatture e gestionale.</p>
 <div class="btns"><a class="btn" href="https://andrea-milaneschi.github.io/calcolatore-costo-orario/">Prova il calcolatore gratuito</a><a class="btn o" href="#contatti">Contattami</a></div>
 </div>
 <a class="shot" href="https://andrea-milaneschi.github.io/cruscotto-marginalita-pmi/"><img src="img/cruscotto.png" alt="Anteprima del cruscotto di marginalità" width="1200" height="630"><span>Guarda un cruscotto di esempio →</span></a>
@@ -182,15 +183,23 @@ footer p{max-width:none;margin:0 0 6px}
 <section class="band alt" id="servizi"><div class="wrap">
 <h2>Servizi</h2>
 <div class="svc4">
-<div><h3>Check-up di bilancio</h3><p>Come sta davvero l'azienda e le prime cose da sistemare.</p></div>
-<div><h3>Marginalità</h3><p>Quanto guadagni su ogni cliente, articolo e commessa.</p></div>
-<div class="hot"><h3>Adeguati assetti</h3><p>Budget, cassa e segnali di allarme richiesti dall'art. 2086 c.c.</p></div>
-<div><h3>Cruscotto mensile</h3><p>I tuoi numeri aggiornati ogni mese, letti insieme.</p></div>
+<div><p class="q">«Come sta davvero la mia azienda?»</p><h3>Check-up di bilancio</h3><p>Leggo gli ultimi bilanci e ti dico in parole semplici cosa va bene, cosa no e le prime cose da sistemare.</p></div>
+<div><p class="q">«Su quali clienti guadagno?»</p><h3>Margini per cliente e articolo</h3><p>Calcolo quanto ti resta davvero su ogni cliente, articolo o commessa, così sai cosa spingere e cosa rinegoziare.</p></div>
+<div class="hot"><p class="q">«Cosa mi chiede la legge?»</p><h3>Budget e controllo della cassa</h3><p>Imposto budget, previsione di cassa e segnali di allarme: gli «adeguati assetti» che il codice civile (art. 2086) richiede a ogni impresa.</p></div>
+<div><p class="q">«Voglio vedere i numeri ogni mese»</p><h3>Cruscotto mensile</h3><p>Un cruscotto con i tuoi numeri aggiornati ogni mese e un incontro per leggerli insieme.</p></div>
 </div>
-<p class="sub" style="margin-top:22px">Primo incontro di 20 minuti gratuito. Poi un preventivo a corpo.</p>
 </div></section>
 
-<section class="band" id="prova"><div class="wrap">
+<section class="band" id="come-funziona"><div class="wrap">
+<h2>Come funziona</h2>
+<div class="steps">
+<div><h3>Ci conosciamo</h3><p>20 minuti gratuiti, di persona o in videochiamata. Mi racconti l'azienda e cosa vuoi capire.</p></div>
+<div><h3>Ricevi il preventivo</h3><p>Un prezzo fisso per il lavoro concordato, con l'elenco dei dati che mi servono. Nessun costo a sorpresa.</p></div>
+<div><h3>Leggiamo i risultati</h3><p>Ricevi un report scritto e lo leggiamo insieme: cosa emerge e cosa fare per prima cosa.</p></div>
+</div>
+</div></section>
+
+<section class="band alt" id="prova"><div class="wrap">
 <h2>Prova gratis</h2>
 <div class="tools">
 <a class="tool" href="https://andrea-milaneschi.github.io/calcolatore-costo-orario/"><img src="img/calcolatore.png" alt="Anteprima del calcolatore del costo orario" width="1200" height="630" loading="lazy"><div><h3>Quanto ti costa un'ora di lavoro?</h3><p>Otto numeri del bilancio. Mandami il risultato e ricevi un commento gratuito in 48 ore.</p><span class="go">Apri il calcolatore →</span></div></a>
@@ -198,7 +207,7 @@ footer p{max-width:none;margin:0 0 6px}
 </div>
 </div></section>
 
-<section class="band alt" id="chi-sono"><div class="wrap me">
+<section class="band" id="chi-sono"><div class="wrap me">
 <div>
 <h2>Chi sono</h2>
 <p>Lavoro nell'industria manifatturiera dal 2020. Oggi sono Responsabile del Laboratorio Controllo Qualità e R&amp;S in Tecnomet. In azienda ho costruito il reporting per la direzione e l'analisi dei costi di produzione; in parallelo aiuto le piccole aziende a leggere i propri numeri.</p>
